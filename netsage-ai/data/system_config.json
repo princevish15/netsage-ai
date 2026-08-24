@@ -1,0 +1,29 @@
+{
+  "app_name": "NetSage AI",
+  "version": "1.0.0",
+  "model": {
+    "provider": "anthropic",
+    "model_name": "claude-sonnet-4-5",
+    "max_tokens": 1000,
+    "temperature": 0.0
+  },
+  "confidence_thresholds": {
+    "auto_flag_high_confidence": 0.85,
+    "require_review_below": 0.60
+  },
+  "hitl": {
+    "require_approval_before_deploy": true,
+    "allow_auto_deploy": false
+  },
+  "paths": {
+    "cases_csv": "data/cases.csv",
+    "audit_log": "docs/model_audit_log.md",
+    "audit_log_csv": "docs/audit_log.csv",
+    "prompt_template": "prompts/diagnose_prompt.md"
+  },
+  "severity_weights": {
+    "High": 3,
+    "Medium": 2,
+    "Low": 1
+  }
+}
